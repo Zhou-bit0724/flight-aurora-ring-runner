@@ -1,0 +1,31 @@
+/* Aurora Ring Runner — full-viewport flight deck, no external assets. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden;
+  background: #12082e;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  color: #fff;
+}
+#wrap {
+  position: fixed; inset: 0; display: grid; place-items: center;
+  background:
+    radial-gradient(1200px 600px at 50% 110%, rgba(255, 122, 89, .35), transparent 60%),
+    radial-gradient(900px 500px at 85% -10%, rgba(64, 224, 208, .25), transparent 60%),
+    linear-gradient(180deg, #160a3d 0%, #2b1055 55%, #12082e 100%);
+}
+#game {
+  display: block;
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#fallback {
+  max-width: 560px; margin: 24px; padding: 28px 32px; text-align: center;
+  background: rgba(10, 6, 36, .82); border: 1px solid rgba(255, 209, 102, .55);
+  border-radius: 18px; box-shadow: 0 24px 70px rgba(0, 0, 0, .55);
+}
+#fallback h1 { margin: 0 0 10px; letter-spacing: .04em; }
+#fallback p { margin: 0; line-height: 1.55; color: #e8e4ff; }
